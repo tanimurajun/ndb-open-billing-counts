@@ -1,5 +1,8 @@
 # ndb-open-billing-counts
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
+
 [日本語](README.ja.md)
 
 This package converts prefectural billing counts from Japan’s NDB Open Data into a tidy table in long format.

@@ -1,5 +1,8 @@
 # ndb-open-billing-counts
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
+
 [English](README.md)
 
 NDBオープンデータから指定した診療行為の都道府県別算定回数を抽出し、long format（縦持ち）の tidy data（整然データ）に整理する Python パッケージです。
