@@ -120,6 +120,10 @@ This package adapts the data preparation code used in our
 The original analysis code and processed data are available on
 [Harvard Dataverse](https://doi.org/10.7910/DVN/FJNBCK).
 
+## Citation
+
+If you use this package in your research, please consider citing the version you used or acknowledging the software. See [CITATION.cff](CITATION.cff) for citation details.
+
 ## AI assistance
 
 The original code was developed using Cursor (Anysphere) with automatic model selection enabled and subsequently refactored for packaging using OpenAI Codex (version 26.1215.41732) with the ChatGPT-6.3-Astra model.

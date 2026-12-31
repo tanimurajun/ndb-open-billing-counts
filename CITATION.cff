@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this package in your research, please consider citing the version you used or acknowledging the software."
+type: software
+title: "ndb-open-billing-counts"
+version: "0.1.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/tanimurajun/ndb-open-billing-counts"
+authors:
+  - family-names: Tanimura
+    given-names: Jun
+    affiliation: "Department of Neurology, Aizawa Hospital, Matsumoto, Japan"
+    orcid: "https://orcid.org/0000-0003-4246-0999"
+abstract: "This Python package extracts prefecture-level billing counts for selected medical procedures from Japan's NDB Open Data Excel workbooks and converts them to a long-format table. It distinguishes suppressed counts from missing values."
+keywords:
+  - Python
+  - NDB Open Data
+  - Japan
+  - medical claims
+  - billing counts
+license: BSD-3-Clause
