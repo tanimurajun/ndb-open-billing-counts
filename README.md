@@ -2,6 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/github/1504877190.svg)](https://doi.org/10.5281/zenodo.25820406)
 
 [日本語](README.ja.md)
 
@@ -123,6 +124,8 @@ The original analysis code and processed data are available on
 ## Citation
 
 If you use this package in your research, please consider citing the version you used or acknowledging the software. See [CITATION.cff](CITATION.cff) for citation details.
+
+Tanimura, J. (2026). *ndb-open-billing-counts* (v0.1.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25820407](https://doi.org/10.5281/zenodo.25820407)
 
 ## AI assistance
 

@@ -3,6 +3,7 @@ message: "If you use this package in your research, please consider citing the v
 type: software
 title: "ndb-open-billing-counts"
 version: "0.1.0"
+doi: "10.5281/zenodo.25820407"
 date-released: "2026-12-31"
 repository-code: "https://github.com/tanimurajun/ndb-open-billing-counts"
 authors:

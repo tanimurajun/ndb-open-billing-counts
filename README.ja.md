@@ -2,6 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/github/1504877190.svg)](https://doi.org/10.5281/zenodo.25820406)
 
 [English](README.md)
 
@@ -109,6 +110,8 @@ Pickle ファイルは信頼できる場所から入手したものだけを読�
 ## 引用・謝辞
 
 このパッケージを研究に使う場合は、引用または謝辞への記載をご検討ください（任意です）。引用に必要な情報は [CITATION.cff](CITATION.cff) にあります。
+
+Tanimura, J. (2026). *ndb-open-billing-counts* (v0.1.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25820407](https://doi.org/10.5281/zenodo.25820407)
 
 ## AI の利用
 
